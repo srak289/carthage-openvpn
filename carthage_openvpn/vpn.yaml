@@ -1,0 +1,19 @@
+config:
+
+endpoints:
+  - blueteam:
+  - hadron:
+    config:
+
+clients:
+  - spencer:
+    config:
+
+  - klee:
+    config:
+
+  - taylor:
+    config:
+
+client_config:
+  - 

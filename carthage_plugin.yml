@@ -1,0 +1,6 @@
+name: carthage_openvpn
+python: .
+package: carthage_openvpn
+depends:
+  - deb: python3-mako
+    pypi: mako
